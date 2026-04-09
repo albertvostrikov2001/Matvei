@@ -3,8 +3,12 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   basePath: "/Matvei",
+  env: {
+    NEXT_PUBLIC_BASE_PATH: "/Matvei",
+  },
   images: {
-    unoptimized: true,
+    loader: "custom",
+    loaderFile: "./lib/imageLoader.ts",
   },
 };
 
